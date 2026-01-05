@@ -1,0 +1,21 @@
+{
+  "name": "PrecisionLine Calgary",
+  "short_name": "PrecisionLine",
+  "description": "Professional parking lot line painting services in Calgary",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ed7412",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

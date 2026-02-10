@@ -147,14 +147,14 @@ const serviceContent: Record<
   },
   "warehouse-floor-markings": {
     heroSubtitle:
-      "Safety lanes, forklift paths, pedestrian walkways, and hazard zones. OSHA-compliant floor marking for industrial facilities and warehouses.",
+      "Safety lanes, forklift paths, pedestrian walkways, and hazard zones. OSHA-compliant floor marking for industrial facilities and warehouses. Year-round availability—indoor work isn't weather dependent.",
     benefits: [
       "OSHA color-coded safety zones",
       "Forklift and pedestrian lane separation",
       "Hazard and equipment boundary marking",
-      "Durable epoxy options available",
+      "Durable epoxy options for high-traffic areas",
       "Minimal production downtime",
-      "Indoor concrete specialists",
+      "Year-round service—weather doesn't affect indoor work",
     ],
     process: [
       { title: "Safety Planning", desc: "Review traffic flow, equipment zones, and OSHA requirements." },
@@ -166,6 +166,29 @@ const serviceContent: Record<
       { question: "What colors are used for warehouse floor marking?", answer: "OSHA recommends: Yellow for caution/aisles, White for equipment/fixtures, Blue for information, Green for safety equipment, Orange for inspection areas, and Red for fire equipment." },
       { question: "Paint or tape for warehouse floors?", answer: "Paint is more durable and cost-effective long-term. We use epoxy-based paints that withstand forklift traffic. Tape can work for temporary layouts." },
       { question: "Can you work around our production schedule?", answer: "Yes! We often do warehouse work in phases or during shift changes. Our quick-cure coatings allow traffic in as little as 4 hours." },
+    ],
+  },
+  "thermoplastic-line-marking": {
+    heroSubtitle:
+      "Maximum durability for high-traffic areas. Thermoplastic markings last 3-5x longer than paint—ideal for parking garages, busy retail lots, and properties where longevity matters most.",
+    benefits: [
+      "3-5x longer lifespan than standard paint",
+      "Excellent for parking garages and high-traffic areas",
+      "Retro-reflective options for night visibility",
+      "Superior adhesion to concrete and asphalt",
+      "Lower lifetime cost despite higher upfront investment",
+      "Resistant to snow plowing and heavy traffic",
+    ],
+    process: [
+      { title: "Surface Evaluation", desc: "Assess pavement condition and confirm thermoplastic suitability." },
+      { title: "Surface Prep", desc: "Clean and prime surface for maximum adhesion." },
+      { title: "Heat Application", desc: "Apply molten thermoplastic with precision equipment." },
+      { title: "Quality Check", desc: "Verify thickness, adhesion, and reflectivity meet specs." },
+    ],
+    faqs: [
+      { question: "When should I choose thermoplastic over paint?", answer: "Thermoplastic is best for high-traffic areas, parking garages, properties with frequent snow plowing, and anywhere you want maximum durability. The higher upfront cost pays off in 2-3x longer intervals between restriping." },
+      { question: "Can thermoplastic be applied over existing paint?", answer: "Yes, in most cases. We'll assess the existing surface condition and recommend the best approach. Proper surface prep is key to adhesion." },
+      { question: "Is thermoplastic available year-round?", answer: "Thermoplastic requires warm conditions for proper application—typically above 15°C. Our season runs May through September in Calgary. For off-season needs, we can use high-durability paint alternatives." },
     ],
   },
 };

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Paintbrush, RefreshCw, Flame, Stamp, Warehouse } from "lucide-react";
+import { ArrowRight, Paintbrush, RefreshCw, Flame, Stamp, Warehouse, Zap } from "lucide-react";
 import { services } from "@/lib/config";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -8,6 +8,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   flame: Flame,
   stamp: Stamp,
   warehouse: Warehouse,
+  zap: Zap,
 };
 
 interface ServicesGridProps {

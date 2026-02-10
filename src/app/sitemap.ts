@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     { url: baseUrl, priority: 1.0 },
     { url: `${baseUrl}/services`, priority: 0.9 },
+    { url: `${baseUrl}/pricing`, priority: 0.9 },
     { url: `${baseUrl}/industries`, priority: 0.8 },
     { url: `${baseUrl}/gallery`, priority: 0.7 },
     { url: `${baseUrl}/about`, priority: 0.7 },

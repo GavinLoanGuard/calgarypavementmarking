@@ -117,6 +117,19 @@ export const services = [
     ],
     icon: "warehouse",
   },
+  {
+    id: "thermoplastic-line-marking",
+    name: "Thermoplastic Line Marking",
+    shortName: "Thermoplastic",
+    description: "Long-lasting thermoplastic marking for high-traffic areas, parking garages, and properties that need maximum durability.",
+    features: [
+      "3–5x longer lasting than paint",
+      "Retro-reflective options available",
+      "Ideal for parking garages & high-traffic lots",
+      "Higher upfront cost, lower lifetime cost",
+    ],
+    icon: "zap",
+  },
 ] as const;
 
 // Industry definitions
@@ -159,8 +172,8 @@ export const locations = [
     id: "calgary",
     name: "Calgary",
     fullName: "Calgary, Alberta",
-    description: "Calgary's trusted parking lot line painting experts. Serving commercial properties across the city from downtown to the industrial parks.",
-    areas: ["Downtown Calgary", "Beltline", "NE Industrial", "SE Industrial", "Chinook", "Deerfoot City", "CrossIron Mills area"],
+    description: "Calgary's trusted parking lot line painting and pavement marking experts. From downtown office towers to NE and SE industrial parks, we serve commercial, retail, condo, and warehouse properties across the city.",
+    areas: ["Downtown Calgary", "Beltline", "NE Industrial", "SE Industrial", "Chinook", "Deerfoot City", "CrossIron Mills area", "Foothills Industrial", "Eastfield"],
     population: "1.3 million",
   },
   {
@@ -192,36 +205,36 @@ export const locations = [
 // FAQ data
 export const faqs = [
   {
-    question: "How much does parking lot striping cost?",
-    answer: "Pricing depends on the size of your lot, number of stalls, and additional markings needed. Most standard parking lots range from $0.50-$1.50 per linear foot for striping. We provide free, detailed quotes within 24 hours—often from photos alone.",
+    question: "How much does parking lot striping cost in Calgary?",
+    answer: "Most Calgary parking lots cost $350–$2,500 to stripe or re-stripe. Standard lines run $0.50–$1.50 per linear foot depending on lot size, line types, and surface condition. We provide free, detailed quotes within 24 hours—often from photos alone. See our full pricing guide at /pricing.",
+  },
+  {
+    question: "How much does it cost to re-stripe a parking lot?",
+    answer: "Re-striping an existing layout is the most affordable option. A 30-stall lot typically runs $350–$700; 50–100 stalls is $700–$2,000. Pricing depends on linear footage, number of special markings (arrows, handicap stalls, fire lanes), and surface condition.",
   },
   {
     question: "How long does the paint take to dry?",
-    answer: "Our traffic paint is typically dry to touch in 15-30 minutes and ready for traffic in 1-2 hours under normal conditions. We use quick-dry formulas specifically designed for parking lots to minimize your downtime.",
+    answer: "Our traffic paint is dry to touch in 15–30 minutes and ready for traffic in 1–2 hours under normal conditions. We use quick-dry formulas specifically designed for parking lots to minimize your downtime.",
   },
   {
     question: "Can you work at night or on weekends?",
-    answer: "Absolutely! We offer flexible scheduling including evenings, nights, and weekends to minimize disruption to your business or residents. Many retail and commercial clients prefer overnight work.",
+    answer: "Absolutely. We offer evenings, nights, and weekends to minimize disruption to your business or residents. Many retail and commercial clients prefer overnight work.",
   },
   {
     question: "How long will the paint last?",
-    answer: "Quality traffic paint typically lasts 2-4 years depending on traffic volume, weather exposure, and surface condition. We use premium paints designed for Calgary's climate and can recommend a maintenance schedule for your property.",
-  },
-  {
-    question: "Do you need to see the property in person to quote?",
-    answer: "Not always! For many jobs, we can provide accurate quotes from photos and satellite imagery. Just send us clear photos of your lot, and we'll get back to you within 24 hours. For larger or complex projects, we'll schedule a quick site visit.",
+    answer: "Quality traffic paint typically lasts 2–4 years depending on traffic volume and weather exposure. We use premium paints designed for Calgary's climate and can set up a maintenance schedule for your property.",
   },
   {
     question: "What about cold or wet weather?",
-    answer: "We monitor weather closely and only apply paint when conditions are right—typically above 10°C with no rain expected for 4 hours. Calgary's dry climate gives us a good painting season from April through October.",
+    answer: "We monitor weather closely and only apply paint above 10°C with no rain expected for 4 hours. Calgary's dry climate gives us a good painting season from April through October. Warehouse and parkade work runs year-round.",
+  },
+  {
+    question: "Do you do warehouse and indoor floor marking?",
+    answer: "Yes—warehouse floor marking is one of our most requested services. We apply safety lanes, forklift paths, pedestrian walkways, and hazard zone markings using OSHA-standard colors. Indoor work runs year-round regardless of weather.",
   },
   {
     question: "Are your markings ADA/accessibility compliant?",
-    answer: "Yes! All our accessible stall markings meet current accessibility standards including proper sizing, symbols, and access aisle markings. We stay current on requirements to ensure your property is compliant.",
-  },
-  {
-    question: "Can you handle large commercial properties?",
-    answer: "Definitely. We've striped properties ranging from 20-stall lots to 500+ stall shopping centers. Our equipment and crew can scale to match your project size while maintaining our quality standards.",
+    answer: "Yes. All accessible stall markings meet current accessibility standards including proper sizing, symbols, and access aisle markings.",
   },
 ];
 

@@ -15,6 +15,7 @@ const navigation = [
       href: `/services/${s.id}`,
     })),
   },
+  { name: "Pricing", href: "/pricing" },
   { name: "Industries", href: "/industries" },
   { name: "Gallery", href: "/gallery" },
   { name: "About", href: "/about" },

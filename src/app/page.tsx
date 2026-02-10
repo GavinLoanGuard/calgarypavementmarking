@@ -18,7 +18,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <Hero
         title="Parking Lot Line Painting"
-        subtitle="Crisp lines, safer traffic flow, minimal downtime. Professional striping for commercial properties across Calgary."
+        subtitle="Parking lot striping, warehouse floor marking, and fire lane painting for commercial properties across Calgary. Quotes in 24 hours."
         location="Calgary"
       />
 
@@ -28,12 +28,31 @@ export default function HomePage() {
       {/* Services Grid */}
       <ServicesGrid limit={3} />
 
-      {/* CTA Banner */}
-      <CTASection 
-        title="Need a Quick Quote?"
-        subtitle="Send us photos of your lot and we'll have a detailed quote to you within 24 hours."
-        variant="primary"
-      />
+      {/* CTA Banner with Pricing Link */}
+      <section className="py-16 md:py-24 bg-primary-500">
+        <div className="container-custom">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold mb-4 text-white">
+              Need a Quick Quote?
+            </h2>
+            <p className="text-lg md:text-xl mb-6 text-white/80">
+              Send us photos of your lot and we&apos;ll have a detailed quote to you within 24 hours.
+            </p>
+            <Link href="/pricing" className="text-white/90 underline text-sm mb-8 block hover:text-white">
+              See pricing guide →
+            </Link>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 font-semibold rounded-lg transition-all duration-200 bg-white text-primary-600 hover:bg-neutral-100 shadow-lg shadow-black/10"
+              >
+                Get a Free Quote
+                <ArrowRight className="w-5 h-5" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Industries We Serve */}
       <section className="section-padding bg-white">

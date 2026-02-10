@@ -100,6 +100,14 @@ export default function Footer() {
             <ul className="flex flex-col gap-3">
               <li>
                 <Link
+                  href="/pricing"
+                  className="text-neutral-400 hover:text-primary-400 transition-colors"
+                >
+                  Pricing Guide
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/about"
                   className="text-neutral-400 hover:text-primary-400 transition-colors"
                 >
